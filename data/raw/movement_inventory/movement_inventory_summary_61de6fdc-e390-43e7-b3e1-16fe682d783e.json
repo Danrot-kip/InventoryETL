@@ -1,0 +1,5902 @@
+{
+    "batchID": "61de6fdc-e390-43e7-b3e1-16fe682d783e",
+    "workDate": "2026-12-01",
+    "endDate": "2026-12-01",
+    "extractionTimestamp": "2026-12-13T09:39:03.473615+00:00",
+    "totalRequests": 736,
+    "successfulRequests": 736,
+    "failedRequests": 0,
+    "countMismatches": 0,
+    "typeMismatches": 0,
+    "totalRecords": 33800,
+    "details": [
+        {
+            "productId": 1,
+            "postharvestId": 202,
+            "movementType": "SC",
+            "apiTotal": 4452,
+            "recordsReceived": 4452,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1,
+            "postharvestId": 202,
+            "movementType": "EP",
+            "apiTotal": 8363,
+            "recordsReceived": 8363,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1,
+            "postharvestId": 202,
+            "movementType": "EF",
+            "apiTotal": 8363,
+            "recordsReceived": 8363,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1,
+            "postharvestId": 202,
+            "movementType": "SM",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1,
+            "postharvestId": 202,
+            "movementType": "RN",
+            "apiTotal": 379,
+            "recordsReceived": 379,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1,
+            "postharvestId": 202,
+            "movementType": "BJ",
+            "apiTotal": 2106,
+            "recordsReceived": 2106,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1,
+            "postharvestId": 202,
+            "movementType": "IF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1,
+            "postharvestId": 202,
+            "movementType": "ST",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1,
+            "postharvestId": 202,
+            "movementType": "ET",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1,
+            "postharvestId": 202,
+            "movementType": "GC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1,
+            "postharvestId": 202,
+            "movementType": "AU",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1,
+            "postharvestId": 202,
+            "movementType": "SA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1,
+            "postharvestId": 202,
+            "movementType": "EA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1,
+            "postharvestId": 202,
+            "movementType": "SY",
+            "apiTotal": 25,
+            "recordsReceived": 25,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1,
+            "postharvestId": 202,
+            "movementType": "DP",
+            "apiTotal": 3,
+            "recordsReceived": 3,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1,
+            "postharvestId": 202,
+            "movementType": "E0",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 31,
+            "postharvestId": 201,
+            "movementType": "SC",
+            "apiTotal": 35,
+            "recordsReceived": 35,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 31,
+            "postharvestId": 201,
+            "movementType": "EP",
+            "apiTotal": 27,
+            "recordsReceived": 27,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 31,
+            "postharvestId": 201,
+            "movementType": "EF",
+            "apiTotal": 27,
+            "recordsReceived": 27,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 31,
+            "postharvestId": 201,
+            "movementType": "SM",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 31,
+            "postharvestId": 201,
+            "movementType": "RN",
+            "apiTotal": 8,
+            "recordsReceived": 8,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 31,
+            "postharvestId": 201,
+            "movementType": "BJ",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 31,
+            "postharvestId": 201,
+            "movementType": "IF",
+            "apiTotal": 3,
+            "recordsReceived": 3,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 31,
+            "postharvestId": 201,
+            "movementType": "ST",
+            "apiTotal": 3,
+            "recordsReceived": 3,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 31,
+            "postharvestId": 201,
+            "movementType": "ET",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 31,
+            "postharvestId": 201,
+            "movementType": "GC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 31,
+            "postharvestId": 201,
+            "movementType": "AU",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 31,
+            "postharvestId": 201,
+            "movementType": "SA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 31,
+            "postharvestId": 201,
+            "movementType": "EA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 31,
+            "postharvestId": 201,
+            "movementType": "SY",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 31,
+            "postharvestId": 201,
+            "movementType": "DP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 31,
+            "postharvestId": 201,
+            "movementType": "E0",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 170,
+            "postharvestId": 201,
+            "movementType": "SC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 170,
+            "postharvestId": 201,
+            "movementType": "EP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 170,
+            "postharvestId": 201,
+            "movementType": "EF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 170,
+            "postharvestId": 201,
+            "movementType": "SM",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 170,
+            "postharvestId": 201,
+            "movementType": "RN",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 170,
+            "postharvestId": 201,
+            "movementType": "BJ",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 170,
+            "postharvestId": 201,
+            "movementType": "IF",
+            "apiTotal": 2,
+            "recordsReceived": 2,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 170,
+            "postharvestId": 201,
+            "movementType": "ST",
+            "apiTotal": 2,
+            "recordsReceived": 2,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 170,
+            "postharvestId": 201,
+            "movementType": "ET",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 170,
+            "postharvestId": 201,
+            "movementType": "GC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 170,
+            "postharvestId": 201,
+            "movementType": "AU",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 170,
+            "postharvestId": 201,
+            "movementType": "SA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 170,
+            "postharvestId": 201,
+            "movementType": "EA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 170,
+            "postharvestId": 201,
+            "movementType": "SY",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 170,
+            "postharvestId": 201,
+            "movementType": "DP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 170,
+            "postharvestId": 201,
+            "movementType": "E0",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 322,
+            "postharvestId": 201,
+            "movementType": "SC",
+            "apiTotal": 139,
+            "recordsReceived": 139,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 322,
+            "postharvestId": 201,
+            "movementType": "EP",
+            "apiTotal": 222,
+            "recordsReceived": 222,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 322,
+            "postharvestId": 201,
+            "movementType": "EF",
+            "apiTotal": 222,
+            "recordsReceived": 222,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 322,
+            "postharvestId": 201,
+            "movementType": "SM",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 322,
+            "postharvestId": 201,
+            "movementType": "RN",
+            "apiTotal": 11,
+            "recordsReceived": 11,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 322,
+            "postharvestId": 201,
+            "movementType": "BJ",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 322,
+            "postharvestId": 201,
+            "movementType": "IF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 322,
+            "postharvestId": 201,
+            "movementType": "ST",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 322,
+            "postharvestId": 201,
+            "movementType": "ET",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 322,
+            "postharvestId": 201,
+            "movementType": "GC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 322,
+            "postharvestId": 201,
+            "movementType": "AU",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 322,
+            "postharvestId": 201,
+            "movementType": "SA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 322,
+            "postharvestId": 201,
+            "movementType": "EA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 322,
+            "postharvestId": 201,
+            "movementType": "SY",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 322,
+            "postharvestId": 201,
+            "movementType": "DP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 322,
+            "postharvestId": 201,
+            "movementType": "E0",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 310,
+            "postharvestId": 201,
+            "movementType": "SC",
+            "apiTotal": 68,
+            "recordsReceived": 68,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 310,
+            "postharvestId": 201,
+            "movementType": "EP",
+            "apiTotal": 23,
+            "recordsReceived": 23,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 310,
+            "postharvestId": 201,
+            "movementType": "EF",
+            "apiTotal": 23,
+            "recordsReceived": 23,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 310,
+            "postharvestId": 201,
+            "movementType": "SM",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 310,
+            "postharvestId": 201,
+            "movementType": "RN",
+            "apiTotal": 3,
+            "recordsReceived": 3,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 310,
+            "postharvestId": 201,
+            "movementType": "BJ",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 310,
+            "postharvestId": 201,
+            "movementType": "IF",
+            "apiTotal": 1,
+            "recordsReceived": 1,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 310,
+            "postharvestId": 201,
+            "movementType": "ST",
+            "apiTotal": 1,
+            "recordsReceived": 1,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 310,
+            "postharvestId": 201,
+            "movementType": "ET",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 310,
+            "postharvestId": 201,
+            "movementType": "GC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 310,
+            "postharvestId": 201,
+            "movementType": "AU",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 310,
+            "postharvestId": 201,
+            "movementType": "SA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 310,
+            "postharvestId": 201,
+            "movementType": "EA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 310,
+            "postharvestId": 201,
+            "movementType": "SY",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 310,
+            "postharvestId": 201,
+            "movementType": "DP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 310,
+            "postharvestId": 201,
+            "movementType": "E0",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 13,
+            "postharvestId": 201,
+            "movementType": "SC",
+            "apiTotal": 68,
+            "recordsReceived": 68,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 13,
+            "postharvestId": 201,
+            "movementType": "EP",
+            "apiTotal": 84,
+            "recordsReceived": 84,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 13,
+            "postharvestId": 201,
+            "movementType": "EF",
+            "apiTotal": 84,
+            "recordsReceived": 84,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 13,
+            "postharvestId": 201,
+            "movementType": "SM",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 13,
+            "postharvestId": 201,
+            "movementType": "RN",
+            "apiTotal": 3,
+            "recordsReceived": 3,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 13,
+            "postharvestId": 201,
+            "movementType": "BJ",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 13,
+            "postharvestId": 201,
+            "movementType": "IF",
+            "apiTotal": 1,
+            "recordsReceived": 1,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 13,
+            "postharvestId": 201,
+            "movementType": "ST",
+            "apiTotal": 1,
+            "recordsReceived": 1,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 13,
+            "postharvestId": 201,
+            "movementType": "ET",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 13,
+            "postharvestId": 201,
+            "movementType": "GC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 13,
+            "postharvestId": 201,
+            "movementType": "AU",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 13,
+            "postharvestId": 201,
+            "movementType": "SA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 13,
+            "postharvestId": 201,
+            "movementType": "EA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 13,
+            "postharvestId": 201,
+            "movementType": "SY",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 13,
+            "postharvestId": 201,
+            "movementType": "DP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 13,
+            "postharvestId": 201,
+            "movementType": "E0",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 5,
+            "postharvestId": 201,
+            "movementType": "SC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 5,
+            "postharvestId": 201,
+            "movementType": "EP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 5,
+            "postharvestId": 201,
+            "movementType": "EF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 5,
+            "postharvestId": 201,
+            "movementType": "SM",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 5,
+            "postharvestId": 201,
+            "movementType": "RN",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 5,
+            "postharvestId": 201,
+            "movementType": "BJ",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 5,
+            "postharvestId": 201,
+            "movementType": "IF",
+            "apiTotal": 1,
+            "recordsReceived": 1,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 5,
+            "postharvestId": 201,
+            "movementType": "ST",
+            "apiTotal": 1,
+            "recordsReceived": 1,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 5,
+            "postharvestId": 201,
+            "movementType": "ET",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 5,
+            "postharvestId": 201,
+            "movementType": "GC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 5,
+            "postharvestId": 201,
+            "movementType": "AU",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 5,
+            "postharvestId": 201,
+            "movementType": "SA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 5,
+            "postharvestId": 201,
+            "movementType": "EA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 5,
+            "postharvestId": 201,
+            "movementType": "SY",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 5,
+            "postharvestId": 201,
+            "movementType": "DP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 5,
+            "postharvestId": 201,
+            "movementType": "E0",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 7,
+            "postharvestId": 201,
+            "movementType": "SC",
+            "apiTotal": 344,
+            "recordsReceived": 344,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 7,
+            "postharvestId": 201,
+            "movementType": "EP",
+            "apiTotal": 424,
+            "recordsReceived": 424,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 7,
+            "postharvestId": 201,
+            "movementType": "EF",
+            "apiTotal": 424,
+            "recordsReceived": 424,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 7,
+            "postharvestId": 201,
+            "movementType": "SM",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 7,
+            "postharvestId": 201,
+            "movementType": "RN",
+            "apiTotal": 11,
+            "recordsReceived": 11,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 7,
+            "postharvestId": 201,
+            "movementType": "BJ",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 7,
+            "postharvestId": 201,
+            "movementType": "IF",
+            "apiTotal": 5,
+            "recordsReceived": 5,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 7,
+            "postharvestId": 201,
+            "movementType": "ST",
+            "apiTotal": 5,
+            "recordsReceived": 5,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 7,
+            "postharvestId": 201,
+            "movementType": "ET",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 7,
+            "postharvestId": 201,
+            "movementType": "GC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 7,
+            "postharvestId": 201,
+            "movementType": "AU",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 7,
+            "postharvestId": 201,
+            "movementType": "SA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 7,
+            "postharvestId": 201,
+            "movementType": "EA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 7,
+            "postharvestId": 201,
+            "movementType": "SY",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 7,
+            "postharvestId": 201,
+            "movementType": "DP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 7,
+            "postharvestId": 201,
+            "movementType": "E0",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 11,
+            "postharvestId": 201,
+            "movementType": "SC",
+            "apiTotal": 997,
+            "recordsReceived": 997,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 11,
+            "postharvestId": 201,
+            "movementType": "EP",
+            "apiTotal": 1702,
+            "recordsReceived": 1702,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 11,
+            "postharvestId": 201,
+            "movementType": "EF",
+            "apiTotal": 1702,
+            "recordsReceived": 1702,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 11,
+            "postharvestId": 201,
+            "movementType": "SM",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 11,
+            "postharvestId": 201,
+            "movementType": "RN",
+            "apiTotal": 90,
+            "recordsReceived": 90,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 11,
+            "postharvestId": 201,
+            "movementType": "BJ",
+            "apiTotal": 239,
+            "recordsReceived": 239,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 11,
+            "postharvestId": 201,
+            "movementType": "IF",
+            "apiTotal": 20,
+            "recordsReceived": 20,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 11,
+            "postharvestId": 201,
+            "movementType": "ST",
+            "apiTotal": 10,
+            "recordsReceived": 10,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 11,
+            "postharvestId": 201,
+            "movementType": "ET",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 11,
+            "postharvestId": 201,
+            "movementType": "GC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 11,
+            "postharvestId": 201,
+            "movementType": "AU",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 11,
+            "postharvestId": 201,
+            "movementType": "SA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 11,
+            "postharvestId": 201,
+            "movementType": "EA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 11,
+            "postharvestId": 201,
+            "movementType": "SY",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 11,
+            "postharvestId": 201,
+            "movementType": "DP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 11,
+            "postharvestId": 201,
+            "movementType": "E0",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 901,
+            "postharvestId": 201,
+            "movementType": "SC",
+            "apiTotal": 30,
+            "recordsReceived": 30,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 901,
+            "postharvestId": 201,
+            "movementType": "EP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 901,
+            "postharvestId": 201,
+            "movementType": "EF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 901,
+            "postharvestId": 201,
+            "movementType": "SM",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 901,
+            "postharvestId": 201,
+            "movementType": "RN",
+            "apiTotal": 3,
+            "recordsReceived": 3,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 901,
+            "postharvestId": 201,
+            "movementType": "BJ",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 901,
+            "postharvestId": 201,
+            "movementType": "IF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 901,
+            "postharvestId": 201,
+            "movementType": "ST",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 901,
+            "postharvestId": 201,
+            "movementType": "ET",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 901,
+            "postharvestId": 201,
+            "movementType": "GC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 901,
+            "postharvestId": 201,
+            "movementType": "AU",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 901,
+            "postharvestId": 201,
+            "movementType": "SA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 901,
+            "postharvestId": 201,
+            "movementType": "EA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 901,
+            "postharvestId": 201,
+            "movementType": "SY",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 901,
+            "postharvestId": 201,
+            "movementType": "DP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 901,
+            "postharvestId": 201,
+            "movementType": "E0",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 83,
+            "postharvestId": 201,
+            "movementType": "SC",
+            "apiTotal": 173,
+            "recordsReceived": 173,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 83,
+            "postharvestId": 201,
+            "movementType": "EP",
+            "apiTotal": 117,
+            "recordsReceived": 117,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 83,
+            "postharvestId": 201,
+            "movementType": "EF",
+            "apiTotal": 117,
+            "recordsReceived": 117,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 83,
+            "postharvestId": 201,
+            "movementType": "SM",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 83,
+            "postharvestId": 201,
+            "movementType": "RN",
+            "apiTotal": 16,
+            "recordsReceived": 16,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 83,
+            "postharvestId": 201,
+            "movementType": "BJ",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 83,
+            "postharvestId": 201,
+            "movementType": "IF",
+            "apiTotal": 4,
+            "recordsReceived": 4,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 83,
+            "postharvestId": 201,
+            "movementType": "ST",
+            "apiTotal": 4,
+            "recordsReceived": 4,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 83,
+            "postharvestId": 201,
+            "movementType": "ET",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 83,
+            "postharvestId": 201,
+            "movementType": "GC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 83,
+            "postharvestId": 201,
+            "movementType": "AU",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 83,
+            "postharvestId": 201,
+            "movementType": "SA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 83,
+            "postharvestId": 201,
+            "movementType": "EA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 83,
+            "postharvestId": 201,
+            "movementType": "SY",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 83,
+            "postharvestId": 201,
+            "movementType": "DP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 83,
+            "postharvestId": 201,
+            "movementType": "E0",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1074,
+            "postharvestId": 201,
+            "movementType": "SC",
+            "apiTotal": 134,
+            "recordsReceived": 134,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1074,
+            "postharvestId": 201,
+            "movementType": "EP",
+            "apiTotal": 135,
+            "recordsReceived": 135,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1074,
+            "postharvestId": 201,
+            "movementType": "EF",
+            "apiTotal": 135,
+            "recordsReceived": 135,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1074,
+            "postharvestId": 201,
+            "movementType": "SM",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1074,
+            "postharvestId": 201,
+            "movementType": "RN",
+            "apiTotal": 11,
+            "recordsReceived": 11,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1074,
+            "postharvestId": 201,
+            "movementType": "BJ",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1074,
+            "postharvestId": 201,
+            "movementType": "IF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1074,
+            "postharvestId": 201,
+            "movementType": "ST",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1074,
+            "postharvestId": 201,
+            "movementType": "ET",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1074,
+            "postharvestId": 201,
+            "movementType": "GC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1074,
+            "postharvestId": 201,
+            "movementType": "AU",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1074,
+            "postharvestId": 201,
+            "movementType": "SA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1074,
+            "postharvestId": 201,
+            "movementType": "EA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1074,
+            "postharvestId": 201,
+            "movementType": "SY",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1074,
+            "postharvestId": 201,
+            "movementType": "DP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1074,
+            "postharvestId": 201,
+            "movementType": "E0",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 591,
+            "postharvestId": 201,
+            "movementType": "SC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 591,
+            "postharvestId": 201,
+            "movementType": "EP",
+            "apiTotal": 112,
+            "recordsReceived": 112,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 591,
+            "postharvestId": 201,
+            "movementType": "EF",
+            "apiTotal": 112,
+            "recordsReceived": 112,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 591,
+            "postharvestId": 201,
+            "movementType": "SM",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 591,
+            "postharvestId": 201,
+            "movementType": "RN",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 591,
+            "postharvestId": 201,
+            "movementType": "BJ",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 591,
+            "postharvestId": 201,
+            "movementType": "IF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 591,
+            "postharvestId": 201,
+            "movementType": "ST",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 591,
+            "postharvestId": 201,
+            "movementType": "ET",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 591,
+            "postharvestId": 201,
+            "movementType": "GC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 591,
+            "postharvestId": 201,
+            "movementType": "AU",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 591,
+            "postharvestId": 201,
+            "movementType": "SA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 591,
+            "postharvestId": 201,
+            "movementType": "EA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 591,
+            "postharvestId": 201,
+            "movementType": "SY",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 591,
+            "postharvestId": 201,
+            "movementType": "DP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 591,
+            "postharvestId": 201,
+            "movementType": "E0",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 593,
+            "postharvestId": 201,
+            "movementType": "SC",
+            "apiTotal": 1,
+            "recordsReceived": 1,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 593,
+            "postharvestId": 201,
+            "movementType": "EP",
+            "apiTotal": 91,
+            "recordsReceived": 91,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 593,
+            "postharvestId": 201,
+            "movementType": "EF",
+            "apiTotal": 91,
+            "recordsReceived": 91,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 593,
+            "postharvestId": 201,
+            "movementType": "SM",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 593,
+            "postharvestId": 201,
+            "movementType": "RN",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 593,
+            "postharvestId": 201,
+            "movementType": "BJ",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 593,
+            "postharvestId": 201,
+            "movementType": "IF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 593,
+            "postharvestId": 201,
+            "movementType": "ST",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 593,
+            "postharvestId": 201,
+            "movementType": "ET",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 593,
+            "postharvestId": 201,
+            "movementType": "GC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 593,
+            "postharvestId": 201,
+            "movementType": "AU",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 593,
+            "postharvestId": 201,
+            "movementType": "SA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 593,
+            "postharvestId": 201,
+            "movementType": "EA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 593,
+            "postharvestId": 201,
+            "movementType": "SY",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 593,
+            "postharvestId": 201,
+            "movementType": "DP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 593,
+            "postharvestId": 201,
+            "movementType": "E0",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 18,
+            "postharvestId": 201,
+            "movementType": "SC",
+            "apiTotal": 7,
+            "recordsReceived": 7,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 18,
+            "postharvestId": 201,
+            "movementType": "EP",
+            "apiTotal": 7,
+            "recordsReceived": 7,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 18,
+            "postharvestId": 201,
+            "movementType": "EF",
+            "apiTotal": 7,
+            "recordsReceived": 7,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 18,
+            "postharvestId": 201,
+            "movementType": "SM",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 18,
+            "postharvestId": 201,
+            "movementType": "RN",
+            "apiTotal": 4,
+            "recordsReceived": 4,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 18,
+            "postharvestId": 201,
+            "movementType": "BJ",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 18,
+            "postharvestId": 201,
+            "movementType": "IF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 18,
+            "postharvestId": 201,
+            "movementType": "ST",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 18,
+            "postharvestId": 201,
+            "movementType": "ET",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 18,
+            "postharvestId": 201,
+            "movementType": "GC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 18,
+            "postharvestId": 201,
+            "movementType": "AU",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 18,
+            "postharvestId": 201,
+            "movementType": "SA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 18,
+            "postharvestId": 201,
+            "movementType": "EA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 18,
+            "postharvestId": 201,
+            "movementType": "SY",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 18,
+            "postharvestId": 201,
+            "movementType": "DP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 18,
+            "postharvestId": 201,
+            "movementType": "E0",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 407,
+            "postharvestId": 201,
+            "movementType": "SC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 407,
+            "postharvestId": 201,
+            "movementType": "EP",
+            "apiTotal": 11,
+            "recordsReceived": 11,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 407,
+            "postharvestId": 201,
+            "movementType": "EF",
+            "apiTotal": 11,
+            "recordsReceived": 11,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 407,
+            "postharvestId": 201,
+            "movementType": "SM",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 407,
+            "postharvestId": 201,
+            "movementType": "RN",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 407,
+            "postharvestId": 201,
+            "movementType": "BJ",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 407,
+            "postharvestId": 201,
+            "movementType": "IF",
+            "apiTotal": 1,
+            "recordsReceived": 1,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 407,
+            "postharvestId": 201,
+            "movementType": "ST",
+            "apiTotal": 1,
+            "recordsReceived": 1,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 407,
+            "postharvestId": 201,
+            "movementType": "ET",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 407,
+            "postharvestId": 201,
+            "movementType": "GC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 407,
+            "postharvestId": 201,
+            "movementType": "AU",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 407,
+            "postharvestId": 201,
+            "movementType": "SA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 407,
+            "postharvestId": 201,
+            "movementType": "EA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 407,
+            "postharvestId": 201,
+            "movementType": "SY",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 407,
+            "postharvestId": 201,
+            "movementType": "DP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 407,
+            "postharvestId": 201,
+            "movementType": "E0",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 594,
+            "postharvestId": 201,
+            "movementType": "SC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 594,
+            "postharvestId": 201,
+            "movementType": "EP",
+            "apiTotal": 18,
+            "recordsReceived": 18,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 594,
+            "postharvestId": 201,
+            "movementType": "EF",
+            "apiTotal": 18,
+            "recordsReceived": 18,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 594,
+            "postharvestId": 201,
+            "movementType": "SM",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 594,
+            "postharvestId": 201,
+            "movementType": "RN",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 594,
+            "postharvestId": 201,
+            "movementType": "BJ",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 594,
+            "postharvestId": 201,
+            "movementType": "IF",
+            "apiTotal": 1,
+            "recordsReceived": 1,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 594,
+            "postharvestId": 201,
+            "movementType": "ST",
+            "apiTotal": 1,
+            "recordsReceived": 1,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 594,
+            "postharvestId": 201,
+            "movementType": "ET",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 594,
+            "postharvestId": 201,
+            "movementType": "GC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 594,
+            "postharvestId": 201,
+            "movementType": "AU",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 594,
+            "postharvestId": 201,
+            "movementType": "SA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 594,
+            "postharvestId": 201,
+            "movementType": "EA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 594,
+            "postharvestId": 201,
+            "movementType": "SY",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 594,
+            "postharvestId": 201,
+            "movementType": "DP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 594,
+            "postharvestId": 201,
+            "movementType": "E0",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 24,
+            "postharvestId": 201,
+            "movementType": "SC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 24,
+            "postharvestId": 201,
+            "movementType": "EP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 24,
+            "postharvestId": 201,
+            "movementType": "EF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 24,
+            "postharvestId": 201,
+            "movementType": "SM",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 24,
+            "postharvestId": 201,
+            "movementType": "RN",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 24,
+            "postharvestId": 201,
+            "movementType": "BJ",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 24,
+            "postharvestId": 201,
+            "movementType": "IF",
+            "apiTotal": 1,
+            "recordsReceived": 1,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 24,
+            "postharvestId": 201,
+            "movementType": "ST",
+            "apiTotal": 1,
+            "recordsReceived": 1,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 24,
+            "postharvestId": 201,
+            "movementType": "ET",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 24,
+            "postharvestId": 201,
+            "movementType": "GC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 24,
+            "postharvestId": 201,
+            "movementType": "AU",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 24,
+            "postharvestId": 201,
+            "movementType": "SA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 24,
+            "postharvestId": 201,
+            "movementType": "EA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 24,
+            "postharvestId": 201,
+            "movementType": "SY",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 24,
+            "postharvestId": 201,
+            "movementType": "DP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 24,
+            "postharvestId": 201,
+            "movementType": "E0",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 2,
+            "postharvestId": 201,
+            "movementType": "SC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 2,
+            "postharvestId": 201,
+            "movementType": "EP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 2,
+            "postharvestId": 201,
+            "movementType": "EF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 2,
+            "postharvestId": 201,
+            "movementType": "SM",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 2,
+            "postharvestId": 201,
+            "movementType": "RN",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 2,
+            "postharvestId": 201,
+            "movementType": "BJ",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 2,
+            "postharvestId": 201,
+            "movementType": "IF",
+            "apiTotal": 2,
+            "recordsReceived": 2,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 2,
+            "postharvestId": 201,
+            "movementType": "ST",
+            "apiTotal": 2,
+            "recordsReceived": 2,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 2,
+            "postharvestId": 201,
+            "movementType": "ET",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 2,
+            "postharvestId": 201,
+            "movementType": "GC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 2,
+            "postharvestId": 201,
+            "movementType": "AU",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 2,
+            "postharvestId": 201,
+            "movementType": "SA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 2,
+            "postharvestId": 201,
+            "movementType": "EA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 2,
+            "postharvestId": 201,
+            "movementType": "SY",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 2,
+            "postharvestId": 201,
+            "movementType": "DP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 2,
+            "postharvestId": 201,
+            "movementType": "E0",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 68,
+            "postharvestId": 201,
+            "movementType": "SC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 68,
+            "postharvestId": 201,
+            "movementType": "EP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 68,
+            "postharvestId": 201,
+            "movementType": "EF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 68,
+            "postharvestId": 201,
+            "movementType": "SM",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 68,
+            "postharvestId": 201,
+            "movementType": "RN",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 68,
+            "postharvestId": 201,
+            "movementType": "BJ",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 68,
+            "postharvestId": 201,
+            "movementType": "IF",
+            "apiTotal": 3,
+            "recordsReceived": 3,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 68,
+            "postharvestId": 201,
+            "movementType": "ST",
+            "apiTotal": 3,
+            "recordsReceived": 3,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 68,
+            "postharvestId": 201,
+            "movementType": "ET",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 68,
+            "postharvestId": 201,
+            "movementType": "GC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 68,
+            "postharvestId": 201,
+            "movementType": "AU",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 68,
+            "postharvestId": 201,
+            "movementType": "SA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 68,
+            "postharvestId": 201,
+            "movementType": "EA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 68,
+            "postharvestId": 201,
+            "movementType": "SY",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 68,
+            "postharvestId": 201,
+            "movementType": "DP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 68,
+            "postharvestId": 201,
+            "movementType": "E0",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 69,
+            "postharvestId": 201,
+            "movementType": "SC",
+            "apiTotal": 7,
+            "recordsReceived": 7,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 69,
+            "postharvestId": 201,
+            "movementType": "EP",
+            "apiTotal": 5,
+            "recordsReceived": 5,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 69,
+            "postharvestId": 201,
+            "movementType": "EF",
+            "apiTotal": 5,
+            "recordsReceived": 5,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 69,
+            "postharvestId": 201,
+            "movementType": "SM",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 69,
+            "postharvestId": 201,
+            "movementType": "RN",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 69,
+            "postharvestId": 201,
+            "movementType": "BJ",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 69,
+            "postharvestId": 201,
+            "movementType": "IF",
+            "apiTotal": 1,
+            "recordsReceived": 1,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 69,
+            "postharvestId": 201,
+            "movementType": "ST",
+            "apiTotal": 1,
+            "recordsReceived": 1,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 69,
+            "postharvestId": 201,
+            "movementType": "ET",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 69,
+            "postharvestId": 201,
+            "movementType": "GC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 69,
+            "postharvestId": 201,
+            "movementType": "AU",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 69,
+            "postharvestId": 201,
+            "movementType": "SA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 69,
+            "postharvestId": 201,
+            "movementType": "EA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 69,
+            "postharvestId": 201,
+            "movementType": "SY",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 69,
+            "postharvestId": 201,
+            "movementType": "DP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 69,
+            "postharvestId": 201,
+            "movementType": "E0",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 4,
+            "postharvestId": 201,
+            "movementType": "SC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 4,
+            "postharvestId": 201,
+            "movementType": "EP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 4,
+            "postharvestId": 201,
+            "movementType": "EF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 4,
+            "postharvestId": 201,
+            "movementType": "SM",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 4,
+            "postharvestId": 201,
+            "movementType": "RN",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 4,
+            "postharvestId": 201,
+            "movementType": "BJ",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 4,
+            "postharvestId": 201,
+            "movementType": "IF",
+            "apiTotal": 2,
+            "recordsReceived": 2,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 4,
+            "postharvestId": 201,
+            "movementType": "ST",
+            "apiTotal": 2,
+            "recordsReceived": 2,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 4,
+            "postharvestId": 201,
+            "movementType": "ET",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 4,
+            "postharvestId": 201,
+            "movementType": "GC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 4,
+            "postharvestId": 201,
+            "movementType": "AU",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 4,
+            "postharvestId": 201,
+            "movementType": "SA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 4,
+            "postharvestId": 201,
+            "movementType": "EA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 4,
+            "postharvestId": 201,
+            "movementType": "SY",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 4,
+            "postharvestId": 201,
+            "movementType": "DP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 4,
+            "postharvestId": 201,
+            "movementType": "E0",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1,
+            "postharvestId": 200,
+            "movementType": "SC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1,
+            "postharvestId": 200,
+            "movementType": "EP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1,
+            "postharvestId": 200,
+            "movementType": "EF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1,
+            "postharvestId": 200,
+            "movementType": "SM",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1,
+            "postharvestId": 200,
+            "movementType": "RN",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1,
+            "postharvestId": 200,
+            "movementType": "BJ",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1,
+            "postharvestId": 200,
+            "movementType": "IF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1,
+            "postharvestId": 200,
+            "movementType": "ST",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1,
+            "postharvestId": 200,
+            "movementType": "ET",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1,
+            "postharvestId": 200,
+            "movementType": "GC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1,
+            "postharvestId": 200,
+            "movementType": "AU",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1,
+            "postharvestId": 200,
+            "movementType": "SA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1,
+            "postharvestId": 200,
+            "movementType": "EA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1,
+            "postharvestId": 200,
+            "movementType": "SY",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1,
+            "postharvestId": 200,
+            "movementType": "DP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1,
+            "postharvestId": 200,
+            "movementType": "E0",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 31,
+            "postharvestId": 200,
+            "movementType": "SC",
+            "apiTotal": 5,
+            "recordsReceived": 5,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 31,
+            "postharvestId": 200,
+            "movementType": "EP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 31,
+            "postharvestId": 200,
+            "movementType": "EF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 31,
+            "postharvestId": 200,
+            "movementType": "SM",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 31,
+            "postharvestId": 200,
+            "movementType": "RN",
+            "apiTotal": 3,
+            "recordsReceived": 3,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 31,
+            "postharvestId": 200,
+            "movementType": "BJ",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 31,
+            "postharvestId": 200,
+            "movementType": "IF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 31,
+            "postharvestId": 200,
+            "movementType": "ST",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 31,
+            "postharvestId": 200,
+            "movementType": "ET",
+            "apiTotal": 5,
+            "recordsReceived": 5,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 31,
+            "postharvestId": 200,
+            "movementType": "GC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 31,
+            "postharvestId": 200,
+            "movementType": "AU",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 31,
+            "postharvestId": 200,
+            "movementType": "SA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 31,
+            "postharvestId": 200,
+            "movementType": "EA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 31,
+            "postharvestId": 200,
+            "movementType": "SY",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 31,
+            "postharvestId": 200,
+            "movementType": "DP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 31,
+            "postharvestId": 200,
+            "movementType": "E0",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 170,
+            "postharvestId": 200,
+            "movementType": "SC",
+            "apiTotal": 2,
+            "recordsReceived": 2,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 170,
+            "postharvestId": 200,
+            "movementType": "EP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 170,
+            "postharvestId": 200,
+            "movementType": "EF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 170,
+            "postharvestId": 200,
+            "movementType": "SM",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 170,
+            "postharvestId": 200,
+            "movementType": "RN",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 170,
+            "postharvestId": 200,
+            "movementType": "BJ",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 170,
+            "postharvestId": 200,
+            "movementType": "IF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 170,
+            "postharvestId": 200,
+            "movementType": "ST",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 170,
+            "postharvestId": 200,
+            "movementType": "ET",
+            "apiTotal": 2,
+            "recordsReceived": 2,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 170,
+            "postharvestId": 200,
+            "movementType": "GC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 170,
+            "postharvestId": 200,
+            "movementType": "AU",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 170,
+            "postharvestId": 200,
+            "movementType": "SA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 170,
+            "postharvestId": 200,
+            "movementType": "EA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 170,
+            "postharvestId": 200,
+            "movementType": "SY",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 170,
+            "postharvestId": 200,
+            "movementType": "DP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 170,
+            "postharvestId": 200,
+            "movementType": "E0",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 322,
+            "postharvestId": 200,
+            "movementType": "SC",
+            "apiTotal": 3,
+            "recordsReceived": 3,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 322,
+            "postharvestId": 200,
+            "movementType": "EP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 322,
+            "postharvestId": 200,
+            "movementType": "EF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 322,
+            "postharvestId": 200,
+            "movementType": "SM",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 322,
+            "postharvestId": 200,
+            "movementType": "RN",
+            "apiTotal": 3,
+            "recordsReceived": 3,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 322,
+            "postharvestId": 200,
+            "movementType": "BJ",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 322,
+            "postharvestId": 200,
+            "movementType": "IF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 322,
+            "postharvestId": 200,
+            "movementType": "ST",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 322,
+            "postharvestId": 200,
+            "movementType": "ET",
+            "apiTotal": 3,
+            "recordsReceived": 3,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 322,
+            "postharvestId": 200,
+            "movementType": "GC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 322,
+            "postharvestId": 200,
+            "movementType": "AU",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 322,
+            "postharvestId": 200,
+            "movementType": "SA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 322,
+            "postharvestId": 200,
+            "movementType": "EA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 322,
+            "postharvestId": 200,
+            "movementType": "SY",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 322,
+            "postharvestId": 200,
+            "movementType": "DP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 322,
+            "postharvestId": 200,
+            "movementType": "E0",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 310,
+            "postharvestId": 200,
+            "movementType": "SC",
+            "apiTotal": 1,
+            "recordsReceived": 1,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 310,
+            "postharvestId": 200,
+            "movementType": "EP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 310,
+            "postharvestId": 200,
+            "movementType": "EF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 310,
+            "postharvestId": 200,
+            "movementType": "SM",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 310,
+            "postharvestId": 200,
+            "movementType": "RN",
+            "apiTotal": 1,
+            "recordsReceived": 1,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 310,
+            "postharvestId": 200,
+            "movementType": "BJ",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 310,
+            "postharvestId": 200,
+            "movementType": "IF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 310,
+            "postharvestId": 200,
+            "movementType": "ST",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 310,
+            "postharvestId": 200,
+            "movementType": "ET",
+            "apiTotal": 1,
+            "recordsReceived": 1,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 310,
+            "postharvestId": 200,
+            "movementType": "GC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 310,
+            "postharvestId": 200,
+            "movementType": "AU",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 310,
+            "postharvestId": 200,
+            "movementType": "SA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 310,
+            "postharvestId": 200,
+            "movementType": "EA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 310,
+            "postharvestId": 200,
+            "movementType": "SY",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 310,
+            "postharvestId": 200,
+            "movementType": "DP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 310,
+            "postharvestId": 200,
+            "movementType": "E0",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 13,
+            "postharvestId": 200,
+            "movementType": "SC",
+            "apiTotal": 1,
+            "recordsReceived": 1,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 13,
+            "postharvestId": 200,
+            "movementType": "EP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 13,
+            "postharvestId": 200,
+            "movementType": "EF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 13,
+            "postharvestId": 200,
+            "movementType": "SM",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 13,
+            "postharvestId": 200,
+            "movementType": "RN",
+            "apiTotal": 1,
+            "recordsReceived": 1,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 13,
+            "postharvestId": 200,
+            "movementType": "BJ",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 13,
+            "postharvestId": 200,
+            "movementType": "IF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 13,
+            "postharvestId": 200,
+            "movementType": "ST",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 13,
+            "postharvestId": 200,
+            "movementType": "ET",
+            "apiTotal": 1,
+            "recordsReceived": 1,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 13,
+            "postharvestId": 200,
+            "movementType": "GC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 13,
+            "postharvestId": 200,
+            "movementType": "AU",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 13,
+            "postharvestId": 200,
+            "movementType": "SA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 13,
+            "postharvestId": 200,
+            "movementType": "EA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 13,
+            "postharvestId": 200,
+            "movementType": "SY",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 13,
+            "postharvestId": 200,
+            "movementType": "DP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 13,
+            "postharvestId": 200,
+            "movementType": "E0",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 5,
+            "postharvestId": 200,
+            "movementType": "SC",
+            "apiTotal": 1,
+            "recordsReceived": 1,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 5,
+            "postharvestId": 200,
+            "movementType": "EP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 5,
+            "postharvestId": 200,
+            "movementType": "EF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 5,
+            "postharvestId": 200,
+            "movementType": "SM",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 5,
+            "postharvestId": 200,
+            "movementType": "RN",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 5,
+            "postharvestId": 200,
+            "movementType": "BJ",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 5,
+            "postharvestId": 200,
+            "movementType": "IF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 5,
+            "postharvestId": 200,
+            "movementType": "ST",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 5,
+            "postharvestId": 200,
+            "movementType": "ET",
+            "apiTotal": 1,
+            "recordsReceived": 1,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 5,
+            "postharvestId": 200,
+            "movementType": "GC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 5,
+            "postharvestId": 200,
+            "movementType": "AU",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 5,
+            "postharvestId": 200,
+            "movementType": "SA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 5,
+            "postharvestId": 200,
+            "movementType": "EA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 5,
+            "postharvestId": 200,
+            "movementType": "SY",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 5,
+            "postharvestId": 200,
+            "movementType": "DP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 5,
+            "postharvestId": 200,
+            "movementType": "E0",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 7,
+            "postharvestId": 200,
+            "movementType": "SC",
+            "apiTotal": 5,
+            "recordsReceived": 5,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 7,
+            "postharvestId": 200,
+            "movementType": "EP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 7,
+            "postharvestId": 200,
+            "movementType": "EF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 7,
+            "postharvestId": 200,
+            "movementType": "SM",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 7,
+            "postharvestId": 200,
+            "movementType": "RN",
+            "apiTotal": 4,
+            "recordsReceived": 4,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 7,
+            "postharvestId": 200,
+            "movementType": "BJ",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 7,
+            "postharvestId": 200,
+            "movementType": "IF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 7,
+            "postharvestId": 200,
+            "movementType": "ST",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 7,
+            "postharvestId": 200,
+            "movementType": "ET",
+            "apiTotal": 5,
+            "recordsReceived": 5,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 7,
+            "postharvestId": 200,
+            "movementType": "GC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 7,
+            "postharvestId": 200,
+            "movementType": "AU",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 7,
+            "postharvestId": 200,
+            "movementType": "SA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 7,
+            "postharvestId": 200,
+            "movementType": "EA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 7,
+            "postharvestId": 200,
+            "movementType": "SY",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 7,
+            "postharvestId": 200,
+            "movementType": "DP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 7,
+            "postharvestId": 200,
+            "movementType": "E0",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 11,
+            "postharvestId": 200,
+            "movementType": "SC",
+            "apiTotal": 10,
+            "recordsReceived": 10,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 11,
+            "postharvestId": 200,
+            "movementType": "EP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 11,
+            "postharvestId": 200,
+            "movementType": "EF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 11,
+            "postharvestId": 200,
+            "movementType": "SM",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 11,
+            "postharvestId": 200,
+            "movementType": "RN",
+            "apiTotal": 9,
+            "recordsReceived": 9,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 11,
+            "postharvestId": 200,
+            "movementType": "BJ",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 11,
+            "postharvestId": 200,
+            "movementType": "IF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 11,
+            "postharvestId": 200,
+            "movementType": "ST",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 11,
+            "postharvestId": 200,
+            "movementType": "ET",
+            "apiTotal": 10,
+            "recordsReceived": 10,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 11,
+            "postharvestId": 200,
+            "movementType": "GC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 11,
+            "postharvestId": 200,
+            "movementType": "AU",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 11,
+            "postharvestId": 200,
+            "movementType": "SA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 11,
+            "postharvestId": 200,
+            "movementType": "EA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 11,
+            "postharvestId": 200,
+            "movementType": "SY",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 11,
+            "postharvestId": 200,
+            "movementType": "DP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 11,
+            "postharvestId": 200,
+            "movementType": "E0",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 901,
+            "postharvestId": 200,
+            "movementType": "SC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 901,
+            "postharvestId": 200,
+            "movementType": "EP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 901,
+            "postharvestId": 200,
+            "movementType": "EF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 901,
+            "postharvestId": 200,
+            "movementType": "SM",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 901,
+            "postharvestId": 200,
+            "movementType": "RN",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 901,
+            "postharvestId": 200,
+            "movementType": "BJ",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 901,
+            "postharvestId": 200,
+            "movementType": "IF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 901,
+            "postharvestId": 200,
+            "movementType": "ST",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 901,
+            "postharvestId": 200,
+            "movementType": "ET",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 901,
+            "postharvestId": 200,
+            "movementType": "GC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 901,
+            "postharvestId": 200,
+            "movementType": "AU",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 901,
+            "postharvestId": 200,
+            "movementType": "SA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 901,
+            "postharvestId": 200,
+            "movementType": "EA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 901,
+            "postharvestId": 200,
+            "movementType": "SY",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 901,
+            "postharvestId": 200,
+            "movementType": "DP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 901,
+            "postharvestId": 200,
+            "movementType": "E0",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 83,
+            "postharvestId": 200,
+            "movementType": "SC",
+            "apiTotal": 4,
+            "recordsReceived": 4,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 83,
+            "postharvestId": 200,
+            "movementType": "EP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 83,
+            "postharvestId": 200,
+            "movementType": "EF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 83,
+            "postharvestId": 200,
+            "movementType": "SM",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 83,
+            "postharvestId": 200,
+            "movementType": "RN",
+            "apiTotal": 1,
+            "recordsReceived": 1,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 83,
+            "postharvestId": 200,
+            "movementType": "BJ",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 83,
+            "postharvestId": 200,
+            "movementType": "IF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 83,
+            "postharvestId": 200,
+            "movementType": "ST",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 83,
+            "postharvestId": 200,
+            "movementType": "ET",
+            "apiTotal": 4,
+            "recordsReceived": 4,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 83,
+            "postharvestId": 200,
+            "movementType": "GC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 83,
+            "postharvestId": 200,
+            "movementType": "AU",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 83,
+            "postharvestId": 200,
+            "movementType": "SA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 83,
+            "postharvestId": 200,
+            "movementType": "EA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 83,
+            "postharvestId": 200,
+            "movementType": "SY",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 83,
+            "postharvestId": 200,
+            "movementType": "DP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 83,
+            "postharvestId": 200,
+            "movementType": "E0",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1074,
+            "postharvestId": 200,
+            "movementType": "SC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1074,
+            "postharvestId": 200,
+            "movementType": "EP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1074,
+            "postharvestId": 200,
+            "movementType": "EF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1074,
+            "postharvestId": 200,
+            "movementType": "SM",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1074,
+            "postharvestId": 200,
+            "movementType": "RN",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1074,
+            "postharvestId": 200,
+            "movementType": "BJ",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1074,
+            "postharvestId": 200,
+            "movementType": "IF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1074,
+            "postharvestId": 200,
+            "movementType": "ST",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1074,
+            "postharvestId": 200,
+            "movementType": "ET",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1074,
+            "postharvestId": 200,
+            "movementType": "GC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1074,
+            "postharvestId": 200,
+            "movementType": "AU",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1074,
+            "postharvestId": 200,
+            "movementType": "SA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1074,
+            "postharvestId": 200,
+            "movementType": "EA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1074,
+            "postharvestId": 200,
+            "movementType": "SY",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1074,
+            "postharvestId": 200,
+            "movementType": "DP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 1074,
+            "postharvestId": 200,
+            "movementType": "E0",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 20,
+            "postharvestId": 200,
+            "movementType": "SC",
+            "apiTotal": 9,
+            "recordsReceived": 9,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 20,
+            "postharvestId": 200,
+            "movementType": "EP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 20,
+            "postharvestId": 200,
+            "movementType": "EF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 20,
+            "postharvestId": 200,
+            "movementType": "SM",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 20,
+            "postharvestId": 200,
+            "movementType": "RN",
+            "apiTotal": 1,
+            "recordsReceived": 1,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 20,
+            "postharvestId": 200,
+            "movementType": "BJ",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 20,
+            "postharvestId": 200,
+            "movementType": "IF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 20,
+            "postharvestId": 200,
+            "movementType": "ST",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 20,
+            "postharvestId": 200,
+            "movementType": "ET",
+            "apiTotal": 9,
+            "recordsReceived": 9,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 20,
+            "postharvestId": 200,
+            "movementType": "GC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 20,
+            "postharvestId": 200,
+            "movementType": "AU",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 20,
+            "postharvestId": 200,
+            "movementType": "SA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 20,
+            "postharvestId": 200,
+            "movementType": "EA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 20,
+            "postharvestId": 200,
+            "movementType": "SY",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 20,
+            "postharvestId": 200,
+            "movementType": "DP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 20,
+            "postharvestId": 200,
+            "movementType": "E0",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 591,
+            "postharvestId": 200,
+            "movementType": "SC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 591,
+            "postharvestId": 200,
+            "movementType": "EP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 591,
+            "postharvestId": 200,
+            "movementType": "EF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 591,
+            "postharvestId": 200,
+            "movementType": "SM",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 591,
+            "postharvestId": 200,
+            "movementType": "RN",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 591,
+            "postharvestId": 200,
+            "movementType": "BJ",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 591,
+            "postharvestId": 200,
+            "movementType": "IF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 591,
+            "postharvestId": 200,
+            "movementType": "ST",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 591,
+            "postharvestId": 200,
+            "movementType": "ET",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 591,
+            "postharvestId": 200,
+            "movementType": "GC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 591,
+            "postharvestId": 200,
+            "movementType": "AU",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 591,
+            "postharvestId": 200,
+            "movementType": "SA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 591,
+            "postharvestId": 200,
+            "movementType": "EA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 591,
+            "postharvestId": 200,
+            "movementType": "SY",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 591,
+            "postharvestId": 200,
+            "movementType": "DP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 591,
+            "postharvestId": 200,
+            "movementType": "E0",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 593,
+            "postharvestId": 200,
+            "movementType": "SC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 593,
+            "postharvestId": 200,
+            "movementType": "EP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 593,
+            "postharvestId": 200,
+            "movementType": "EF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 593,
+            "postharvestId": 200,
+            "movementType": "SM",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 593,
+            "postharvestId": 200,
+            "movementType": "RN",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 593,
+            "postharvestId": 200,
+            "movementType": "BJ",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 593,
+            "postharvestId": 200,
+            "movementType": "IF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 593,
+            "postharvestId": 200,
+            "movementType": "ST",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 593,
+            "postharvestId": 200,
+            "movementType": "ET",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 593,
+            "postharvestId": 200,
+            "movementType": "GC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 593,
+            "postharvestId": 200,
+            "movementType": "AU",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 593,
+            "postharvestId": 200,
+            "movementType": "SA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 593,
+            "postharvestId": 200,
+            "movementType": "EA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 593,
+            "postharvestId": 200,
+            "movementType": "SY",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 593,
+            "postharvestId": 200,
+            "movementType": "DP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 593,
+            "postharvestId": 200,
+            "movementType": "E0",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 18,
+            "postharvestId": 200,
+            "movementType": "SC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 18,
+            "postharvestId": 200,
+            "movementType": "EP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 18,
+            "postharvestId": 200,
+            "movementType": "EF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 18,
+            "postharvestId": 200,
+            "movementType": "SM",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 18,
+            "postharvestId": 200,
+            "movementType": "RN",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 18,
+            "postharvestId": 200,
+            "movementType": "BJ",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 18,
+            "postharvestId": 200,
+            "movementType": "IF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 18,
+            "postharvestId": 200,
+            "movementType": "ST",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 18,
+            "postharvestId": 200,
+            "movementType": "ET",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 18,
+            "postharvestId": 200,
+            "movementType": "GC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 18,
+            "postharvestId": 200,
+            "movementType": "AU",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 18,
+            "postharvestId": 200,
+            "movementType": "SA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 18,
+            "postharvestId": 200,
+            "movementType": "EA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 18,
+            "postharvestId": 200,
+            "movementType": "SY",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 18,
+            "postharvestId": 200,
+            "movementType": "DP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 18,
+            "postharvestId": 200,
+            "movementType": "E0",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 407,
+            "postharvestId": 200,
+            "movementType": "SC",
+            "apiTotal": 1,
+            "recordsReceived": 1,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 407,
+            "postharvestId": 200,
+            "movementType": "EP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 407,
+            "postharvestId": 200,
+            "movementType": "EF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 407,
+            "postharvestId": 200,
+            "movementType": "SM",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 407,
+            "postharvestId": 200,
+            "movementType": "RN",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 407,
+            "postharvestId": 200,
+            "movementType": "BJ",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 407,
+            "postharvestId": 200,
+            "movementType": "IF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 407,
+            "postharvestId": 200,
+            "movementType": "ST",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 407,
+            "postharvestId": 200,
+            "movementType": "ET",
+            "apiTotal": 1,
+            "recordsReceived": 1,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 407,
+            "postharvestId": 200,
+            "movementType": "GC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 407,
+            "postharvestId": 200,
+            "movementType": "AU",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 407,
+            "postharvestId": 200,
+            "movementType": "SA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 407,
+            "postharvestId": 200,
+            "movementType": "EA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 407,
+            "postharvestId": 200,
+            "movementType": "SY",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 407,
+            "postharvestId": 200,
+            "movementType": "DP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 407,
+            "postharvestId": 200,
+            "movementType": "E0",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 594,
+            "postharvestId": 200,
+            "movementType": "SC",
+            "apiTotal": 1,
+            "recordsReceived": 1,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 594,
+            "postharvestId": 200,
+            "movementType": "EP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 594,
+            "postharvestId": 200,
+            "movementType": "EF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 594,
+            "postharvestId": 200,
+            "movementType": "SM",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 594,
+            "postharvestId": 200,
+            "movementType": "RN",
+            "apiTotal": 1,
+            "recordsReceived": 1,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 594,
+            "postharvestId": 200,
+            "movementType": "BJ",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 594,
+            "postharvestId": 200,
+            "movementType": "IF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 594,
+            "postharvestId": 200,
+            "movementType": "ST",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 594,
+            "postharvestId": 200,
+            "movementType": "ET",
+            "apiTotal": 1,
+            "recordsReceived": 1,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 594,
+            "postharvestId": 200,
+            "movementType": "GC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 594,
+            "postharvestId": 200,
+            "movementType": "AU",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 594,
+            "postharvestId": 200,
+            "movementType": "SA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 594,
+            "postharvestId": 200,
+            "movementType": "EA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 594,
+            "postharvestId": 200,
+            "movementType": "SY",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 594,
+            "postharvestId": 200,
+            "movementType": "DP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 594,
+            "postharvestId": 200,
+            "movementType": "E0",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 24,
+            "postharvestId": 200,
+            "movementType": "SC",
+            "apiTotal": 1,
+            "recordsReceived": 1,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 24,
+            "postharvestId": 200,
+            "movementType": "EP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 24,
+            "postharvestId": 200,
+            "movementType": "EF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 24,
+            "postharvestId": 200,
+            "movementType": "SM",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 24,
+            "postharvestId": 200,
+            "movementType": "RN",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 24,
+            "postharvestId": 200,
+            "movementType": "BJ",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 24,
+            "postharvestId": 200,
+            "movementType": "IF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 24,
+            "postharvestId": 200,
+            "movementType": "ST",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 24,
+            "postharvestId": 200,
+            "movementType": "ET",
+            "apiTotal": 1,
+            "recordsReceived": 1,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 24,
+            "postharvestId": 200,
+            "movementType": "GC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 24,
+            "postharvestId": 200,
+            "movementType": "AU",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 24,
+            "postharvestId": 200,
+            "movementType": "SA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 24,
+            "postharvestId": 200,
+            "movementType": "EA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 24,
+            "postharvestId": 200,
+            "movementType": "SY",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 24,
+            "postharvestId": 200,
+            "movementType": "DP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 24,
+            "postharvestId": 200,
+            "movementType": "E0",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 2,
+            "postharvestId": 200,
+            "movementType": "SC",
+            "apiTotal": 2,
+            "recordsReceived": 2,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 2,
+            "postharvestId": 200,
+            "movementType": "EP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 2,
+            "postharvestId": 200,
+            "movementType": "EF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 2,
+            "postharvestId": 200,
+            "movementType": "SM",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 2,
+            "postharvestId": 200,
+            "movementType": "RN",
+            "apiTotal": 3,
+            "recordsReceived": 3,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 2,
+            "postharvestId": 200,
+            "movementType": "BJ",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 2,
+            "postharvestId": 200,
+            "movementType": "IF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 2,
+            "postharvestId": 200,
+            "movementType": "ST",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 2,
+            "postharvestId": 200,
+            "movementType": "ET",
+            "apiTotal": 2,
+            "recordsReceived": 2,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 2,
+            "postharvestId": 200,
+            "movementType": "GC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 2,
+            "postharvestId": 200,
+            "movementType": "AU",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 2,
+            "postharvestId": 200,
+            "movementType": "SA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 2,
+            "postharvestId": 200,
+            "movementType": "EA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 2,
+            "postharvestId": 200,
+            "movementType": "SY",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 2,
+            "postharvestId": 200,
+            "movementType": "DP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 2,
+            "postharvestId": 200,
+            "movementType": "E0",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 68,
+            "postharvestId": 200,
+            "movementType": "SC",
+            "apiTotal": 3,
+            "recordsReceived": 3,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 68,
+            "postharvestId": 200,
+            "movementType": "EP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 68,
+            "postharvestId": 200,
+            "movementType": "EF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 68,
+            "postharvestId": 200,
+            "movementType": "SM",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 68,
+            "postharvestId": 200,
+            "movementType": "RN",
+            "apiTotal": 3,
+            "recordsReceived": 3,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 68,
+            "postharvestId": 200,
+            "movementType": "BJ",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 68,
+            "postharvestId": 200,
+            "movementType": "IF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 68,
+            "postharvestId": 200,
+            "movementType": "ST",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 68,
+            "postharvestId": 200,
+            "movementType": "ET",
+            "apiTotal": 3,
+            "recordsReceived": 3,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 68,
+            "postharvestId": 200,
+            "movementType": "GC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 68,
+            "postharvestId": 200,
+            "movementType": "AU",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 68,
+            "postharvestId": 200,
+            "movementType": "SA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 68,
+            "postharvestId": 200,
+            "movementType": "EA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 68,
+            "postharvestId": 200,
+            "movementType": "SY",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 68,
+            "postharvestId": 200,
+            "movementType": "DP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 68,
+            "postharvestId": 200,
+            "movementType": "E0",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 69,
+            "postharvestId": 200,
+            "movementType": "SC",
+            "apiTotal": 1,
+            "recordsReceived": 1,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 69,
+            "postharvestId": 200,
+            "movementType": "EP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 69,
+            "postharvestId": 200,
+            "movementType": "EF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 69,
+            "postharvestId": 200,
+            "movementType": "SM",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 69,
+            "postharvestId": 200,
+            "movementType": "RN",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 69,
+            "postharvestId": 200,
+            "movementType": "BJ",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 69,
+            "postharvestId": 200,
+            "movementType": "IF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 69,
+            "postharvestId": 200,
+            "movementType": "ST",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 69,
+            "postharvestId": 200,
+            "movementType": "ET",
+            "apiTotal": 1,
+            "recordsReceived": 1,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 69,
+            "postharvestId": 200,
+            "movementType": "GC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 69,
+            "postharvestId": 200,
+            "movementType": "AU",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 69,
+            "postharvestId": 200,
+            "movementType": "SA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 69,
+            "postharvestId": 200,
+            "movementType": "EA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 69,
+            "postharvestId": 200,
+            "movementType": "SY",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 69,
+            "postharvestId": 200,
+            "movementType": "DP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 69,
+            "postharvestId": 200,
+            "movementType": "E0",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 4,
+            "postharvestId": 200,
+            "movementType": "SC",
+            "apiTotal": 2,
+            "recordsReceived": 2,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 4,
+            "postharvestId": 200,
+            "movementType": "EP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 4,
+            "postharvestId": 200,
+            "movementType": "EF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 4,
+            "postharvestId": 200,
+            "movementType": "SM",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 4,
+            "postharvestId": 200,
+            "movementType": "RN",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 4,
+            "postharvestId": 200,
+            "movementType": "BJ",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 4,
+            "postharvestId": 200,
+            "movementType": "IF",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 4,
+            "postharvestId": 200,
+            "movementType": "ST",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 4,
+            "postharvestId": 200,
+            "movementType": "ET",
+            "apiTotal": 2,
+            "recordsReceived": 2,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 4,
+            "postharvestId": 200,
+            "movementType": "GC",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 4,
+            "postharvestId": 200,
+            "movementType": "AU",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 4,
+            "postharvestId": 200,
+            "movementType": "SA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 4,
+            "postharvestId": 200,
+            "movementType": "EA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 4,
+            "postharvestId": 200,
+            "movementType": "SY",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 4,
+            "postharvestId": 200,
+            "movementType": "DP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 4,
+            "postharvestId": 200,
+            "movementType": "E0",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 20,
+            "postharvestId": 204,
+            "movementType": "SC",
+            "apiTotal": 453,
+            "recordsReceived": 453,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 20,
+            "postharvestId": 204,
+            "movementType": "EP",
+            "apiTotal": 517,
+            "recordsReceived": 517,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 20,
+            "postharvestId": 204,
+            "movementType": "EF",
+            "apiTotal": 517,
+            "recordsReceived": 517,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 20,
+            "postharvestId": 204,
+            "movementType": "SM",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 20,
+            "postharvestId": 204,
+            "movementType": "RN",
+            "apiTotal": 15,
+            "recordsReceived": 15,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 20,
+            "postharvestId": 204,
+            "movementType": "BJ",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 20,
+            "postharvestId": 204,
+            "movementType": "IF",
+            "apiTotal": 9,
+            "recordsReceived": 9,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 20,
+            "postharvestId": 204,
+            "movementType": "ST",
+            "apiTotal": 8,
+            "recordsReceived": 8,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 20,
+            "postharvestId": 204,
+            "movementType": "ET",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 20,
+            "postharvestId": 204,
+            "movementType": "GC",
+            "apiTotal": 12,
+            "recordsReceived": 12,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 20,
+            "postharvestId": 204,
+            "movementType": "AU",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 20,
+            "postharvestId": 204,
+            "movementType": "SA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 20,
+            "postharvestId": 204,
+            "movementType": "EA",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 20,
+            "postharvestId": 204,
+            "movementType": "SY",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 20,
+            "postharvestId": 204,
+            "movementType": "DP",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "productId": 20,
+            "postharvestId": 204,
+            "movementType": "E0",
+            "apiTotal": 0,
+            "recordsReceived": 0,
+            "status": "SUCCESS"
+        }
+    ]
+}
