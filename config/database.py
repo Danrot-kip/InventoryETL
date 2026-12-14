@@ -34,3 +34,13 @@ if __name__ == "__main__":
     except Exception as error:
         print("SQL SERVER CONNECTION FAILED")
         print(error)
+
+def get_staging_connection():
+    connection_string = (
+        f"DRIVER={{{DB_DRIVER}}};"
+        f"SERVER={DB_SERVER};"
+        "DATABASE=fdim_Staging;"
+        "Trusted_Connection=yes;"
+        f"TrustServerCertificate={DB_TRUST_CERTIFICATE};"
+    )
+    return pyodbc.connect(connection_string)
