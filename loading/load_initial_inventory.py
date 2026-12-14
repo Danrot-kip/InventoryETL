@@ -3,7 +3,7 @@ import json
 import sys
 import uuid
 from pathlib import Path
-from datetime import datetime
+from datetime import datetime, date
 
 # Project root
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
@@ -76,6 +76,7 @@ SOURCE_COLUMNS = [
 ]
 
 INSERT_COLUMNS = SOURCE_COLUMNS + [
+    "RequestDate",
     "LoadDate",
     "SourceSystem",
     "BatchID"
@@ -88,10 +89,12 @@ def load_raw_records():
         raise FileNotFoundError(f"Raw file not found: {RAW_FILE}")
 
     records = []
+    request_dates = set()
 
     print("Reading raw JSONL file...")
 
     with open(RAW_FILE, "r", encoding="utf-8") as file:
+
         for line_number, line in enumerate(file, start=1):
 
             if not line.strip():
@@ -112,6 +115,24 @@ def load_raw_records():
                     f"Unexpected BatchID at line {line_number}"
                 )
 
+            # Validate RequestDate from extraction metadata
+            request_date_value = metadata.get("RequestDate")
+
+            if not request_date_value:
+                raise ValueError(
+                    f"Missing RequestDate at line {line_number}"
+                )
+
+            try:
+                request_date = date.fromisoformat(request_date_value)
+            except (TypeError, ValueError):
+                raise ValueError(
+                    f"Invalid RequestDate at line {line_number}: "
+                    f"{request_date_value}"
+                )
+
+            request_dates.add(request_date)
+
             missing_columns = [
                 column for column in SOURCE_COLUMNS
                 if column not in source_data
@@ -131,16 +152,25 @@ def load_raw_records():
             f"Expected {EXPECTED_RECORDS}, received {len(records)}"
         )
 
-    print(f"Validated records: {len(records):,}")
+    if len(request_dates) != 1:
+        raise ValueError(
+            f"Expected one RequestDate for the batch, "
+            f"found: {request_dates}"
+        )
 
-    return records
+    request_date = request_dates.pop()
+
+    print(f"Validated records: {len(records):,}")
+    print(f"Request date: {request_date}")
+
+    return records, request_date
 
 
 def load_staging():
 
     print("\nINITIAL INVENTORY STAGING LOAD")
 
-    raw_records = load_raw_records()
+    raw_records, request_date = load_raw_records()
 
     placeholders = ", ".join(["?"] * len(INSERT_COLUMNS))
 
@@ -155,7 +185,6 @@ def load_staging():
     """
 
     load_date = datetime.now()
-
     batch_uuid = str(uuid.UUID(BATCH_ID))
 
     rows = []
@@ -165,6 +194,7 @@ def load_staging():
         row = [record[column] for column in SOURCE_COLUMNS]
 
         row.extend([
+            request_date,
             load_date,
             "Inventory API",
             batch_uuid
@@ -177,7 +207,7 @@ def load_staging():
 
     try:
 
-        # Prevent loading the same batch twice.
+        # Prevent loading the same batch twice
         cursor.execute(
             """
             SELECT COUNT(*)
@@ -222,6 +252,7 @@ def load_staging():
 
         print("\nSTAGING LOAD SUCCESSFUL")
         print(f"Batch ID: {BATCH_ID}")
+        print(f"Request date: {request_date}")
         print(f"Records inserted: {loaded_count:,}")
 
     except Exception:
