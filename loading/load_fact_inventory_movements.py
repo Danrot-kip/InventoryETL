@@ -1,322 +1,438 @@
 
 import os
+import sys
 import pyodbc
+from uuid import UUID
+from pathlib import Path
 from dotenv import load_dotenv
 
-load_dotenv()
 
-DB_SERVER = os.getenv("DB_SERVER")
-DB_DRIVER = os.getenv("DB_DRIVER")
-DB_TRUST_CERTIFICATE = os.getenv(
-    "DB_TRUST_CERTIFICATE", "yes"
-)
+# --------------------------------------------------
+# PROJECT CONFIGURATION
+# --------------------------------------------------
 
-BATCH_ID = "c18a8bed-f796-40a4-9df1-53f936646232"
-EXPECTED_RECORDS = 33801
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(PROJECT_ROOT))
+
+load_dotenv(PROJECT_ROOT / ".env")
+
+SERVER = os.getenv("DB_SERVER")
+DRIVER = os.getenv("DB_DRIVER", "ODBC Driver 18 for SQL Server")
+TRUST_CERTIFICATE = os.getenv("DB_TRUST_CERTIFICATE", "yes")
+
+DATABASE = "fdim_DWH"
+
+BATCH_ID = "6bcb08c9-76d3-4f18-965b-512c7f15bffe"
+EXPECTED_RECORDS = 31473
+
+STAGING_TABLE = "fdim_Staging.dbo.Stg_InitialInventory"
+FACT_TABLE = "dwh.FactInitialInventory"
 
 
-def get_dwh_connection():
+# --------------------------------------------------
+# DATABASE CONNECTION
+# --------------------------------------------------
+
+def get_connection():
+
+    if not SERVER:
+        raise ValueError("DB_SERVER is missing from .env")
+
     connection_string = (
-        f"DRIVER={{{DB_DRIVER}}};"
-        f"SERVER={DB_SERVER};"
-        "DATABASE=fdim_DWH;"
+        f"DRIVER={{{DRIVER}}};"
+        f"SERVER={SERVER};"
+        f"DATABASE={DATABASE};"
         "Trusted_Connection=yes;"
-        f"TrustServerCertificate={DB_TRUST_CERTIFICATE};"
+        f"TrustServerCertificate={TRUST_CERTIFICATE};"
     )
-    return pyodbc.connect(connection_string)
+
+    return pyodbc.connect(connection_string, autocommit=False)
 
 
-def main():
+# --------------------------------------------------
+# LOAD FACT INITIAL INVENTORY
+# --------------------------------------------------
 
-    connection = None
+def load_fact_initial_inventory():
+
+    batch_uuid = UUID(BATCH_ID)
+
+    print("\nINITIAL INVENTORY FACT LOAD")
+    print("-" * 55)
+    print(f"Batch ID: {BATCH_ID}")
+    print(f"Expected records: {EXPECTED_RECORDS:,}")
+
+    conn = None
 
     try:
-        print("=" * 60)
-        print("FACT INVENTORY MOVEMENTS LOAD")
-        print("=" * 60)
 
-        connection = get_dwh_connection()
-        cursor = connection.cursor()
+        conn = get_connection()
+        cursor = conn.cursor()
 
-        # Disable autocommit so the load is transactional.
-        connection.autocommit = False
+        # ------------------------------------------
+        # 1. CHECK STAGING RECORD COUNT
+        # ------------------------------------------
 
-        print("Connected to DWH.")
-
-        # Check staging record count.
-        cursor.execute("""
+        cursor.execute(
+            f"""
             SELECT COUNT(*)
-            FROM fdim_Staging.dbo.stg_InventoryMovementReport
+            FROM {STAGING_TABLE}
             WHERE BatchID = ?
-        """, BATCH_ID)
+            """,
+            str(batch_uuid)
+        )
 
         staging_count = cursor.fetchone()[0]
 
-        print(f"Staging records: {staging_count}")
+        print(f"\nStaging records: {staging_count:,}")
 
         if staging_count != EXPECTED_RECORDS:
             raise ValueError(
-                f"Expected {EXPECTED_RECORDS} records, "
-                f"found {staging_count}."
+                f"Staging count mismatch. "
+                f"Expected {EXPECTED_RECORDS:,}, "
+                f"found {staging_count:,}."
             )
 
-        # Prevent reloading records already in the fact table.
-        cursor.execute("""
+        # ------------------------------------------
+        # 2. PREVENT DUPLICATE FACT LOADING
+        # ------------------------------------------
+
+        cursor.execute(
+            f"""
             SELECT COUNT(*)
-            FROM dwh.FactInventoryMovements F
-            INNER JOIN fdim_Staging.dbo.stg_InventoryMovementReport S
-                ON F.StagingID = S.StagingID
-            WHERE S.BatchID = ?
-        """, BATCH_ID)
+            FROM {FACT_TABLE}
+            WHERE BatchID = ?
+            """,
+            str(batch_uuid)
+        )
 
-        existing_count = cursor.fetchone()[0]
+        existing_batch_records = cursor.fetchone()[0]
 
-        if existing_count > 0:
+        if existing_batch_records > 0:
             raise ValueError(
-                f"{existing_count} records from this batch "
-                "already exist in the fact table. Load cancelled."
+                f"Batch already exists in fact table: "
+                f"{existing_batch_records:,} records."
             )
 
-        # Verify all dimension and product mapping lookups.
-        cursor.execute("""
+        cursor.execute(
+            f"""
             SELECT COUNT(*)
-            FROM fdim_Staging.dbo.stg_InventoryMovementReport S
+            FROM {STAGING_TABLE} s
+            INNER JOIN {FACT_TABLE} f
+                ON f.StagingID = s.StagingID
+            WHERE s.BatchID = ?
+            """,
+            str(batch_uuid)
+        )
 
-            LEFT JOIN dwh.DimDate D
-                ON D.FullDate = CAST(S.workDate AS DATE)
+        existing_staging_records = cursor.fetchone()[0]
 
-            LEFT JOIN dwh.DimMovementType MT
-                ON MT.MovementTypeID = S.movementTypeId
-
-            LEFT JOIN dwh.DimProduct P
-                ON P.ProductID = S.productId
-
-            LEFT JOIN dwh.DimWarehouse W
-                ON W.WarehouseName = S.warehouse
-
-            LEFT JOIN dwh.DimWarehouse DW
-                ON DW.WarehouseName = S.destinationWarehouse
-
-            LEFT JOIN dwh.NameMapping NM
-                ON NM.EntityType = 'PRODUCT_MASTER'
-                AND NM.SourceValue = S.productMaster
-                AND NM.IsActive = 1
-
-            WHERE S.BatchID = ?
-              AND (
-                    D.DateKey IS NULL
-                 OR MT.MovementTypeKey IS NULL
-                 OR P.ProductKey IS NULL
-                 OR W.WarehouseKey IS NULL
-                 OR (
-                      NULLIF(S.destinationWarehouse, '') IS NOT NULL
-                      AND DW.WarehouseKey IS NULL
-                    )
-                 OR NM.MappingID IS NULL
-              )
-        """, BATCH_ID)
-
-        unmatched_count = cursor.fetchone()[0]
-
-        if unmatched_count > 0:
+        if existing_staging_records > 0:
             raise ValueError(
-                f"{unmatched_count} records have missing "
-                "dimension or product mapping lookups."
+                f"{existing_staging_records:,} staging records "
+                f"have already been loaded into the fact table."
             )
 
-        print("All dimension lookups verified.")
+        print("Duplicate check: PASSED")
 
-        # Insert fact records.
-        insert_sql = """
-        INSERT INTO dwh.FactInventoryMovements
+        # ------------------------------------------
+        # 3. VALIDATE DIMENSION MAPPINGS
+        # ------------------------------------------
+
+        cursor.execute(
+            f"""
+            SELECT
+                COUNT(*) AS TotalRecords,
+
+                SUM(CASE WHEN dd.DateKey IS NULL
+                    THEN 1 ELSE 0 END) AS MissingDates,
+
+                SUM(CASE WHEN dp.ProductKey IS NULL
+                    THEN 1 ELSE 0 END) AS MissingProducts,
+
+                SUM(CASE WHEN dw.WarehouseKey IS NULL
+                    THEN 1 ELSE 0 END) AS MissingWarehouses
+
+            FROM {STAGING_TABLE} s
+
+            LEFT JOIN dwh.DimDate dd
+                ON dd.FullDate = CAST(s.closeDate AS DATE)
+
+            LEFT JOIN dwh.DimProduct dp
+                ON dp.ProductID = s.productId
+
+            LEFT JOIN dwh.DimWarehouse dw
+                ON dw.WarehouseKey =
+                    CASE s.warehouseId
+                        WHEN 512 THEN 1
+                        WHEN 128 THEN 2
+                        WHEN 8 THEN 6
+                        WHEN 39 THEN 8
+                    END
+
+            WHERE s.BatchID = ?
+            """,
+            str(batch_uuid)
+        )
+
+        validation = cursor.fetchone()
+
+        missing_dates = validation[1] or 0
+        missing_products = validation[2] or 0
+        missing_warehouses = validation[3] or 0
+
+        print("\nDIMENSION VALIDATION")
+        print(f"Missing dates: {missing_dates}")
+        print(f"Missing products: {missing_products}")
+        print(f"Missing warehouses: {missing_warehouses}")
+
+        if missing_dates or missing_products or missing_warehouses:
+            raise ValueError(
+                "Dimension validation failed. "
+                "Resolve missing dimension mappings before loading."
+            )
+
+        print("Dimension validation: PASSED")
+
+        # ------------------------------------------
+        # 4. INSERT INTO FACT TABLE
+        # ------------------------------------------
+
+        print("\nInserting records into FactInitialInventory...")
+
+        insert_sql = f"""
+        INSERT INTO {FACT_TABLE}
         (
             DateKey,
-            MovementTypeKey,
             ProductKey,
             WarehouseKey,
-            DestinationWarehouseKey,
             StagingID,
+            BatchID,
+            RequestDate,
+            LoadDate,
+            SourceSystem,
 
-            consecutive,
-            workDate,
-            remission,
-            purchaseOrder,
-            entryNumber,
-            movementTypeId,
-            movementType,
-            productMaster,
-            StandardProductMaster,
-            productId,
-            productDetail,
-            variety,
-            color,
-            colorGroup,
-            grade,
-            gradeMaster,
-            packages,
-            stemsPerBunch,
-            totalStems,
-            farm,
+            closeDate,
+            postharvesId,
             postharvest,
+            warehouseId,
             warehouse,
-            cause,
-            [type],
-            movementDate,
-            [hour],
+            empresa,
+            firstEntryDate,
+            entryHour,
+            yearWeek,
+            week,
+            serial,
+            productId,
+            product,
+            varietyId,
+            variety,
+            colorGroupId,
+            colorGroup,
+            colorId,
+            color,
+            gradeId,
+            grade,
+            gradeMasterId,
+            gradeMaster,
+            cutTypeId,
             cutType,
+            stemsPerBunch,
+            bunchesBalance,
+            stemsBalance,
+            totalStems,
+            productMaster,
             brand,
-            location,
-            isCertFV,
-            isCertRAC,
+            groupBrand,
+            farm,
+            packageType,
             [order],
             item,
             recipeId,
             client,
-            [status],
-            [line],
-            materialType,
-            packageType,
-            serial,
-            thirdPartyId,
-            [user],
+            location,
+            dispatched,
+            deleted,
             destinationWarehouse,
-            transportType,
-            createdAt,
-
-            BatchID,
-            LoadDate,
-            SourceSystem
+            gradeQualityId,
+            gradeQuality,
+            labelPostharvest,
+            tunnelEntryDate,
+            lastMovementType,
+            masterCompany,
+            StandardProductMaster
         )
+
         SELECT
-            D.DateKey,
-            MT.MovementTypeKey,
-            P.ProductKey,
-            W.WarehouseKey,
-            DW.WarehouseKey,
-            S.StagingID,
+            dd.DateKey,
+            dp.ProductKey,
+            dw.WarehouseKey,
+            s.StagingID,
+            s.BatchID,
+            s.RequestDate,
+            s.LoadDate,
+            s.SourceSystem,
 
-            S.consecutive,
-            S.workDate,
-            S.remission,
-            S.purchaseOrder,
-            S.entryNumber,
-            S.movementTypeId,
-            S.movementType,
-            S.productMaster,
-            NM.StandardValue,
-            S.productId,
-            S.productDetail,
-            S.variety,
-            S.color,
-            S.colorGroup,
-            S.grade,
-            S.gradeMaster,
-            S.packages,
-            S.stemsPerBunch,
-            S.totalStems,
-            S.farm,
-            S.postharvest,
-            S.warehouse,
-            S.cause,
-            S.[type],
-            S.movementDate,
-            S.[hour],
-            S.cutType,
-            S.brand,
-            S.location,
-            S.isCertFV,
-            S.isCertRAC,
-            S.[order],
-            S.item,
-            S.recipeId,
-            S.client,
-            S.[status],
-            S.[line],
-            S.materialType,
-            S.packageType,
-            S.serial,
-            S.thirdPartyId,
-            S.[user],
-            S.destinationWarehouse,
-            S.transportType,
-            S.createdAt,
+            s.closeDate,
+            s.postharvesId,
+            s.postharvest,
+            s.warehouseId,
+            s.warehouse,
+            s.empresa,
+            s.firstEntryDate,
+            s.entryHour,
+            s.yearWeek,
+            s.week,
+            s.serial,
+            s.productId,
+            s.product,
+            s.varietyId,
+            s.variety,
+            s.colorGroupId,
+            s.colorGroup,
+            s.colorId,
+            s.color,
+            s.gradeId,
+            s.grade,
+            s.gradeMasterId,
+            s.gradeMaster,
+            s.cutTypeId,
+            s.cutType,
+            s.stemsPerBunch,
+            s.bunchesBalance,
+            s.stemsBalance,
+            s.totalStems,
+            s.productMaster,
+            s.brand,
+            s.groupBrand,
+            s.farm,
+            s.packageType,
+            s.[order],
+            s.item,
+            s.recipeId,
+            s.client,
+            s.location,
+            s.dispatched,
+            s.deleted,
+            s.destinationWarehouse,
+            s.gradeQualityId,
+            s.gradeQuality,
+            s.labelPostharvest,
+            s.tunnelEntryDate,
+            s.lastMovementType,
+            s.masterCompany,
 
-            S.BatchID,
-            S.LoadDate,
-            S.SourceSystem
+            COALESCE(nm.StandardValue, s.productMaster)
 
-        FROM fdim_Staging.dbo.stg_InventoryMovementReport S
+        FROM {STAGING_TABLE} s
 
-        INNER JOIN dwh.DimDate D
-            ON D.FullDate = CAST(S.workDate AS DATE)
+        INNER JOIN dwh.DimDate dd
+            ON dd.FullDate = CAST(s.closeDate AS DATE)
 
-        INNER JOIN dwh.DimMovementType MT
-            ON MT.MovementTypeID = S.movementTypeId
+        INNER JOIN dwh.DimProduct dp
+            ON dp.ProductID = s.productId
 
-        INNER JOIN dwh.DimProduct P
-            ON P.ProductID = S.productId
+        INNER JOIN dwh.DimWarehouse dw
+            ON dw.WarehouseKey =
+                CASE s.warehouseId
+                    WHEN 512 THEN 1
+                    WHEN 128 THEN 2
+                    WHEN 8 THEN 6
+                    WHEN 39 THEN 8
+                END
 
-        INNER JOIN dwh.DimWarehouse W
-            ON W.WarehouseName = S.warehouse
+        OUTER APPLY
+        (
+            SELECT TOP 1
+                n.StandardValue
+            FROM dwh.NameMapping n
+            WHERE n.EntityType = 'PRODUCT_MASTER'
+              AND n.SourceValue = s.productMaster
+              AND n.IsActive = 1
+            ORDER BY n.MappingID DESC
+        ) nm
 
-        LEFT JOIN dwh.DimWarehouse DW
-            ON DW.WarehouseName = S.destinationWarehouse
-
-        INNER JOIN dwh.NameMapping NM
-            ON NM.EntityType = 'PRODUCT_MASTER'
-            AND NM.SourceValue = S.productMaster
-            AND NM.IsActive = 1
-
-        WHERE S.BatchID = ?
+        WHERE s.BatchID = ?
         """
 
-        print("Loading fact records...")
+        cursor.execute(insert_sql, str(batch_uuid))
 
-        cursor.execute(insert_sql, BATCH_ID)
+        # ------------------------------------------
+        # 5. VERIFY INSERTED RECORDS
+        # ------------------------------------------
 
-        inserted_count = cursor.rowcount
-
-        if inserted_count != EXPECTED_RECORDS:
-            raise ValueError(
-                f"Expected {EXPECTED_RECORDS} inserted records, "
-                f"but SQL Server reported {inserted_count}."
-            )
-
-        # Verify records within the transaction.
-        cursor.execute("""
+        cursor.execute(
+            f"""
             SELECT COUNT(*)
-            FROM dwh.FactInventoryMovements
+            FROM {FACT_TABLE}
             WHERE BatchID = ?
-        """, BATCH_ID)
+            """,
+            str(batch_uuid)
+        )
 
         fact_count = cursor.fetchone()[0]
 
+        print(f"\nFact records inserted: {fact_count:,}")
+
         if fact_count != EXPECTED_RECORDS:
             raise ValueError(
-                f"Fact verification failed: {fact_count} records."
+                f"Fact count mismatch. Expected "
+                f"{EXPECTED_RECORDS:,}, found {fact_count:,}."
             )
 
-        connection.commit()
+        # Verify unique staging records
+        cursor.execute(
+            f"""
+            SELECT
+                COUNT(*) AS TotalRecords,
+                COUNT(DISTINCT StagingID) AS UniqueStagingRecords
+            FROM {FACT_TABLE}
+            WHERE BatchID = ?
+            """,
+            str(batch_uuid)
+        )
 
-        print("\nFACT LOAD SUCCESSFUL")
+        total_records, unique_records = cursor.fetchone()
+
+        if total_records != unique_records:
+            raise ValueError(
+                "StagingID uniqueness validation failed."
+            )
+
+        # ------------------------------------------
+        # 6. COMMIT
+        # ------------------------------------------
+
+        conn.commit()
+
+        print("\n" + "=" * 55)
+        print("INITIAL INVENTORY FACT LOAD SUCCESSFUL")
+        print("=" * 55)
         print(f"Batch ID: {BATCH_ID}")
-        print(f"Records inserted: {inserted_count}")
-        print(f"Records verified: {fact_count}")
+        print(f"Records loaded: {fact_count:,}")
+        print(f"Unique staging records: {unique_records:,}")
+        print("Transaction committed successfully.")
 
     except Exception as error:
 
-        if connection is not None:
-            connection.rollback()
+        if conn:
+            conn.rollback()
 
         print("\nFACT LOAD FAILED")
         print(f"Error: {error}")
         print("Transaction rolled back.")
 
+        raise
+
     finally:
 
-        if connection is not None:
-            connection.close()
+        if conn:
+            conn.close()
 
+
+# --------------------------------------------------
+# MAIN
+# --------------------------------------------------
 
 if __name__ == "__main__":
-    main()
+    load_fact_initial_inventory()

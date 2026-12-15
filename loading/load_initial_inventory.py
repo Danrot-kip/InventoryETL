@@ -1,4 +1,5 @@
 
+import argparse
 import json
 import sys
 import uuid
@@ -11,18 +12,6 @@ sys.path.insert(0, str(PROJECT_ROOT))
 
 from config.database import get_staging_connection
 
-# Latest raw extraction
-BATCH_ID = "f022715c-576c-4f48-b6af-d392113ff9b5"
-
-RAW_FILE = (
-    PROJECT_ROOT
-    / "data"
-    / "raw"
-    / "initial_inventory"
-    / f"initial_inventory_2026-12-01_{BATCH_ID}.jsonl"
-)
-
-EXPECTED_RECORDS = 28860
 
 SOURCE_COLUMNS = [
     "closeDate",
@@ -83,17 +72,39 @@ INSERT_COLUMNS = SOURCE_COLUMNS + [
 ]
 
 
-def load_raw_records():
+def load_raw_records(request_date):
 
-    if not RAW_FILE.exists():
-        raise FileNotFoundError(f"Raw file not found: {RAW_FILE}")
+    raw_directory = (
+        PROJECT_ROOT
+        / "data"
+        / "raw"
+        / "initial_inventory"
+    )
 
-    records = []
-    request_dates = set()
+    pattern = f"initial_inventory_{request_date}_*.jsonl"
+    matching_files = list(raw_directory.glob(pattern))
 
+    if not matching_files:
+        raise FileNotFoundError(
+            f"No raw extraction found for request date {request_date}"
+        )
+
+    if len(matching_files) > 1:
+        raise ValueError(
+            f"Multiple raw files found for {request_date}. "
+            "Please check the extraction files."
+        )
+
+    raw_file = matching_files[0]
+
+    print(f"Raw file: {raw_file}")
     print("Reading raw JSONL file...")
 
-    with open(RAW_FILE, "r", encoding="utf-8") as file:
+    records = []
+    batch_ids = set()
+    request_dates = set()
+
+    with open(raw_file, "r", encoding="utf-8") as file:
 
         for line_number, line in enumerate(file, start=1):
 
@@ -110,31 +121,38 @@ def load_raw_records():
             source_data = item["source_data"]
             metadata = item["etl_metadata"]
 
-            if metadata.get("BatchID") != BATCH_ID:
+            batch_id = metadata.get("BatchID")
+            metadata_request_date = metadata.get("RequestDate")
+
+            if not batch_id:
                 raise ValueError(
-                    f"Unexpected BatchID at line {line_number}"
+                    f"Missing BatchID at line {line_number}"
                 )
 
-            # Validate RequestDate from extraction metadata
-            request_date_value = metadata.get("RequestDate")
-
-            if not request_date_value:
+            if not metadata_request_date:
                 raise ValueError(
                     f"Missing RequestDate at line {line_number}"
                 )
 
             try:
-                request_date = date.fromisoformat(request_date_value)
+                batch_uuid = str(uuid.UUID(batch_id))
+                record_request_date = date.fromisoformat(
+                    metadata_request_date
+                )
             except (TypeError, ValueError):
                 raise ValueError(
-                    f"Invalid RequestDate at line {line_number}: "
-                    f"{request_date_value}"
+                    f"Invalid ETL metadata at line {line_number}"
                 )
 
-            request_dates.add(request_date)
+            if record_request_date != request_date:
+                raise ValueError(
+                    f"Unexpected RequestDate at line {line_number}: "
+                    f"{record_request_date}"
+                )
 
             missing_columns = [
-                column for column in SOURCE_COLUMNS
+                column
+                for column in SOURCE_COLUMNS
                 if column not in source_data
             ]
 
@@ -144,35 +162,43 @@ def load_raw_records():
                     f"{missing_columns}"
                 )
 
+            batch_ids.add(batch_uuid)
+            request_dates.add(record_request_date)
             records.append(source_data)
 
-    if len(records) != EXPECTED_RECORDS:
+    if not records:
+        raise ValueError("Raw file contains no records.")
+
+    if len(batch_ids) != 1:
         raise ValueError(
-            f"Record count mismatch. "
-            f"Expected {EXPECTED_RECORDS}, received {len(records)}"
+            f"Expected one BatchID, found: {batch_ids}"
         )
 
     if len(request_dates) != 1:
         raise ValueError(
-            f"Expected one RequestDate for the batch, "
-            f"found: {request_dates}"
+            f"Expected one RequestDate, found: {request_dates}"
         )
 
-    request_date = request_dates.pop()
+    batch_id = batch_ids.pop()
 
-    print(f"Validated records: {len(records):,}")
+    print(f"Batch ID: {batch_id}")
     print(f"Request date: {request_date}")
+    print(f"Records validated: {len(records):,}")
 
-    return records, request_date
+    return records, batch_id
 
 
-def load_staging():
+def load_staging(request_date):
 
     print("\nINITIAL INVENTORY STAGING LOAD")
 
-    raw_records, request_date = load_raw_records()
+    raw_records, batch_id = load_raw_records(request_date)
 
-    placeholders = ", ".join(["?"] * len(INSERT_COLUMNS))
+    expected_records = len(raw_records)
+
+    placeholders = ", ".join(
+        ["?"] * len(INSERT_COLUMNS)
+    )
 
     column_sql = ", ".join(
         f"[{column}]" for column in INSERT_COLUMNS
@@ -185,19 +211,21 @@ def load_staging():
     """
 
     load_date = datetime.now()
-    batch_uuid = str(uuid.UUID(BATCH_ID))
 
     rows = []
 
     for record in raw_records:
 
-        row = [record[column] for column in SOURCE_COLUMNS]
+        row = [
+            record[column]
+            for column in SOURCE_COLUMNS
+        ]
 
         row.extend([
             request_date,
             load_date,
             "Inventory API",
-            batch_uuid
+            batch_id
         ])
 
         rows.append(tuple(row))
@@ -214,7 +242,7 @@ def load_staging():
             FROM dbo.Stg_InitialInventory
             WHERE BatchID = ?
             """,
-            batch_uuid
+            batch_id
         )
 
         existing_count = cursor.fetchone()[0]
@@ -228,30 +256,31 @@ def load_staging():
         print("Inserting records into staging...")
 
         cursor.fast_executemany = False
-
         cursor.executemany(insert_sql, rows)
 
+        # Verify records inserted for this batch
         cursor.execute(
             """
             SELECT COUNT(*)
             FROM dbo.Stg_InitialInventory
             WHERE BatchID = ?
             """,
-            batch_uuid
+            batch_id
         )
 
         loaded_count = cursor.fetchone()[0]
 
-        if loaded_count != EXPECTED_RECORDS:
+        if loaded_count != expected_records:
             raise ValueError(
                 f"Verification failed. "
-                f"Expected {EXPECTED_RECORDS}, found {loaded_count}"
+                f"Expected {expected_records:,}, "
+                f"found {loaded_count:,}"
             )
 
         connection.commit()
 
         print("\nSTAGING LOAD SUCCESSFUL")
-        print(f"Batch ID: {BATCH_ID}")
+        print(f"Batch ID: {batch_id}")
         print(f"Request date: {request_date}")
         print(f"Records inserted: {loaded_count:,}")
 
@@ -265,4 +294,22 @@ def load_staging():
 
 
 if __name__ == "__main__":
-    load_staging()
+
+    parser = argparse.ArgumentParser(
+        description="Load Initial Inventory into staging."
+    )
+
+    parser.add_argument(
+        "--date",
+        required=True,
+        help="API request date in YYYY-MM-DD format."
+    )
+
+    args = parser.parse_args()
+
+    try:
+        request_date = date.fromisoformat(args.date)
+    except ValueError:
+        parser.error("Date must be in YYYY-MM-DD format.")
+
+    load_staging(request_date)
