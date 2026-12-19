@@ -18,13 +18,14 @@ from config.database import get_connection
 
 RAW_FILE = (
     PROJECT_ROOT
+    /"extraction"
     / "data"
     / "raw"
     / "movement_inventory"
-    / "movement_inventory_2026-12-01_c18a8bed-f796-40a4-9df1-53f936646232.jsonl"
+    / "movement_inventory_2026-12-17_f8bb0072-c7f8-4d16-8380-2b5b0f4ae3b6.jsonl"
 )
 
-EXPECTED_BATCH_ID = "c18a8bed-f796-40a4-9df1-53f936646232"
+EXPECTED_BATCH_ID = "f8bb0072-c7f8-4d16-8380-2b5b0f4ae3b6"
 
 TABLE_NAME = "dbo.stg_InventoryMovementReport"
 
@@ -98,9 +99,9 @@ def read_raw_file():
 
             records.append(tuple(row))
 
-    if len(records) != 33801:
+    if len(records) != 85157:
         raise ValueError(
-            f"Expected 33,801 records but found {len(records)}"
+            f"Expected 85,157 records but found {len(records)}"
         )
 
     print(f"Validated records: {len(records):,}")
@@ -198,7 +199,7 @@ def verify_load():
         print(f"First load: {result[2]}")
         print(f"Last load: {result[3]}")
 
-        if result[0] != 33801 or result[1] != 1:
+        if result[0] != 85157 or result[1] != 1:
             raise RuntimeError("Staging verification failed.")
 
     finally:
