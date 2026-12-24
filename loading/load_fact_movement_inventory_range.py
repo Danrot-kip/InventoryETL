@@ -15,7 +15,7 @@ DATABASE = "fdim_DWH"
 STAGING_TABLE = "fdim_Staging.dbo.stg_InventoryMovementReport"
 FACT_TABLE = "dwh.FactInventoryMovements"
 
-DRY_RUN =False
+DRY_RUN =True
 
 EXPECTED_DAILY_COUNTS = {
     "2026-12-02": [30404],
