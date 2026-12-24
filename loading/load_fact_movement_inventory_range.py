@@ -15,7 +15,7 @@ DATABASE = "fdim_DWH"
 STAGING_TABLE = "fdim_Staging.dbo.stg_InventoryMovementReport"
 FACT_TABLE = "dwh.FactInventoryMovements"
 
-DRY_RUN = True
+DRY_RUN =False
 
 EXPECTED_DAILY_COUNTS = {
     "2026-12-02": [30404],
@@ -169,18 +169,38 @@ def discover_batches(cursor):
 # CHECK TABLE COLUMNS
 # ============================================================
 
+
+
 def get_table_columns(cursor, table_name):
 
-    cursor.execute("""
-        SELECT COLUMN_NAME
-        FROM INFORMATION_SCHEMA.COLUMNS
-        WHERE TABLE_SCHEMA = ?
-          AND TABLE_NAME = ?
-        ORDER BY ORDINAL_POSITION;
-    """, table_name.split(".")[-2],
-         table_name.split(".")[-1])
+    parts = table_name.split(".")
 
-    return {row.COLUMN_NAME for row in cursor.fetchall()}
+    if len(parts) == 3:
+        database, schema, table = parts
+
+    elif len(parts) == 2:
+        schema, table = parts
+        database = DATABASE
+
+    else:
+        raise ValueError(
+            f"Invalid table name: {table_name}"
+        )
+
+    query = f"""
+        SELECT c.name
+        FROM [{database}].sys.columns c
+        INNER JOIN [{database}].sys.tables t
+            ON c.object_id = t.object_id
+        INNER JOIN [{database}].sys.schemas sc
+            ON t.schema_id = sc.schema_id
+        WHERE sc.name = ?
+          AND t.name = ?;
+    """
+
+    cursor.execute(query, schema, table)
+
+    return {row[0] for row in cursor.fetchall()}
 
 
 # ============================================================
@@ -412,7 +432,7 @@ def build_insert_sql(cursor):
         OUTER APPLY (
             SELECT TOP 1 nm.StandardValue
             FROM dwh.NameMapping nm
-            WHERE nm.MappingType = 'PRODUCT_MASTER'
+            WHERE nm.EntityType = 'PRODUCT_MASTER'
               AND nm.SourceValue = s.productMaster
               AND nm.IsActive = 1
         ) nm
@@ -445,6 +465,8 @@ def main():
         print("\nSTEP 1: DISCOVERING STAGING BATCHES")
 
         batches = discover_batches(cursor)
+        insert_sql = build_insert_sql(cursor)
+        print("FACT INSERT MAPPING VERIFIED")
 
         print(f"Batches discovered: {len(batches)}")
         print(f"Expected records: {EXPECTED_TOTAL:,}")
@@ -518,13 +540,14 @@ def main():
                 continue
 
             # Reached only in live mode.
-            insert_sql = build_insert_sql(cursor)
+
 
             try:
 
                 cursor.execute(insert_sql, batch_id)
 
-                inserted = cursor.rowcount
+                cursor.execute("SELECT @@ROWCOUNT;")
+                inserted = cursor.fetchone()[0]
 
                 if inserted != expected:
                     raise RuntimeError(
